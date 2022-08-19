@@ -2,6 +2,6 @@
 
 ***
 
-### Bookings CRD
+### Reviews CRD
 
 ***
