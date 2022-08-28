@@ -15,6 +15,7 @@ AwayBnB allows people to create homes to rent around the world.
 
 * [Database Schema](https://github.com/EdgarMLee/AwayBnB/wiki/Database-Schema)
 * [Features](https://github.com/EdgarMLee/AwayBnB/wiki/Features)
+* [API Routes](https://github.com/EdgarMLee/AwayBnB/wiki/API-Routes)
 * [Redux State Shape](https://github.com/EdgarMLee/AwayBnB/wiki/Redux-State-Shape)
 
 ***
