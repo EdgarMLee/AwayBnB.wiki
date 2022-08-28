@@ -1,7 +1,9 @@
 # API Routes for AwayBnB, project clone of AirBnB
 
 ## Database Schema Design
-https://github.com/EdgarMLee/Wk12AirBnB/wiki/Database-Schema
+
+![image](https://user-images.githubusercontent.com/101891232/187090648-7aa7b994-265e-49d9-9b57-cf4aae614711.png)
+
 ## API Documentation
 
 ## FEATURE 0: USER AUTHORIZATION
