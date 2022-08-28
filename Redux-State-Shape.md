@@ -1,4 +1,4 @@
-### AwayBnB Redux State Shape Template
+### AwayBnB Redux State Shape PseudoCode
 ```
 store = {
   session: {
