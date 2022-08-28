@@ -1,4 +1,4 @@
-# `API Routes for AwayBnB, project clone of AirBnB`
+# API Routes for AwayBnB, project clone of AirBnB
 
 ## Database Schema Design
 https://github.com/EdgarMLee/Wk12AirBnB/wiki/Database-Schema
