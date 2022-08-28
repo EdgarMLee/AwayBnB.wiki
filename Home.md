@@ -39,3 +39,28 @@ npx dotenv sequelzie db:seed:all
 ### Your local host should be running with full functionality now!
 
 ***
+
+# Home Page:
+
+![image](https://user-images.githubusercontent.com/101891232/187090540-f33c16ae-332f-470c-b346-28bd5e363cce.png)
+
+# Find Spot:
+
+![image](https://user-images.githubusercontent.com/101891232/187090561-3c024bc4-8a16-4c9a-8f7c-24929236e53f.png)
+
+# View My Spots:
+
+![image](https://user-images.githubusercontent.com/101891232/187090574-90471b48-a2fc-4255-ac1d-7d9c81dd92fa.png)
+
+# Reviews:
+
+![image](https://user-images.githubusercontent.com/101891232/187090598-d449fd98-08ea-4905-93a6-836a318bdffa.png)
+
+
+# View My Reviews:
+
+![image](https://user-images.githubusercontent.com/101891232/187090585-a48df491-b31d-49b4-bc2f-357f7f92abbc.png)
+
+# Host Your Home:
+
+![image](https://user-images.githubusercontent.com/101891232/187090612-30f841e8-9393-4cbf-8164-c56e2d7a105f.png)
