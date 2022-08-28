@@ -1,4 +1,6 @@
 # Welcome to AwayBnB, my project clone of AirBnB!
+AwayBnB allows people to create homes to rent around the world. 
+
 ## This project was developed utilizing:
 
 * ####  Backend: Express/Sequelize
