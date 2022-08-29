@@ -8,6 +8,7 @@ AwayBnB allows people to create homes to rent around the world.
 * #### Frontend: React/Redux/JS
 
 * ####  Hosted on Heroku
+[AwayBnB](https://airbnb-away.herokuapp.com/)
 
 ***
 
